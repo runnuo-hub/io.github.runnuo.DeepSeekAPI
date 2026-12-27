@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.DeepSeekAPI"
+runtime_id = "deepseek-api"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "067f45b145270bb769f8a9c3828d21652f4d920825205be9a6a8d6e294f2bf7f"
+
+[files]
+"provider.toml" = "fd4352626136ad0a508ca68d6083fffbc19aa44759320c09ddf902188066fdbf"
+"plugin.wasm" = "fa3d0fc41c23b0230162c0d27d706acffc906c9a76986a9059d14a715be0d0bb"

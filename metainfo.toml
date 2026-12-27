@@ -1,0 +1,5 @@
+schema = 1
+id = "com.hihusky.DeepSeekAPI"
+name = "DeepSeek API"
+summary = "DeepSeek platform: Responses wire, effort-object catalog, balance quota"
+developer = "com.hihusky"
