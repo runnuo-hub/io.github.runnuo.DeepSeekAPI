@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.DeepSeekAPI"
+id = "io.github.runnuo.DeepSeekAPI"
 name = "DeepSeek API"
 summary = "DeepSeek platform: Responses wire, effort-object catalog, balance quota"
-developer = "com.hihusky"
+developer = "io.github.runnuo"

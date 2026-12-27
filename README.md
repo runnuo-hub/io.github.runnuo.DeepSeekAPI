@@ -2,7 +2,7 @@
 
 DeepSeek platform: Responses wire, effort-object catalog, balance quota
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.DeepSeekAPI` on Linux x86-64. Desktop identifies this package as `deepseek-api`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.DeepSeekAPI` on Linux x86-64. Desktop identifies this package as `deepseek-api`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.
